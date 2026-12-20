@@ -37,4 +37,4 @@
 </picture>
 </p>
 
-<img src="assets/khatam.svg" width="16" height="16" alt=""> <samp>updated <!--date-->19 dec 2026<!--/date--></samp>
+<img src="assets/khatam.svg" width="16" height="16" alt=""> <samp>updated <!--date-->20 dec 2026<!--/date--></samp>
